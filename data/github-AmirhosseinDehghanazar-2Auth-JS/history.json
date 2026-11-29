@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.978Z"
   },
-  "lastSyncedAt": "2026-11-29T04:31:52.221Z",
+  "lastSyncedAt": "2026-11-29T14:43:46.936Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -519,6 +519,10 @@
       "2026-11-27": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-11-28": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "views": {
@@ -1019,6 +1023,10 @@
         "uniques": 0
       },
       "2026-11-27": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-11-28": {
         "count": 0,
         "uniques": 0
       }
@@ -1941,16 +1949,6 @@
   ],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-06T04:06:33.178Z",
-      "items": [
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-06T13:25:50.327Z",
       "items": [
         {
@@ -2250,22 +2248,15 @@
     },
     {
       "collectedAt": "2026-11-29T04:31:52.221Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-29T14:43:46.936Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-06T04:06:33.178Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/2Auth-JS",
-          "title": "Overview",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-06T13:25:50.327Z",
       "items": [
         {
@@ -2576,6 +2567,10 @@
     },
     {
       "collectedAt": "2026-11-29T04:31:52.221Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-29T14:43:46.936Z",
       "items": []
     }
   ],
