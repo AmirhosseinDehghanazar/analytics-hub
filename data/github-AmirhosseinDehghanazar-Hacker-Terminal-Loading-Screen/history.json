@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.896Z"
   },
-  "lastSyncedAt": "2026-12-01T08:04:32.390Z",
+  "lastSyncedAt": "2026-12-02T09:43:17.398Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -529,6 +529,10 @@
         "uniques": 0
       },
       "2026-11-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-01": {
         "count": 0,
         "uniques": 0
       }
@@ -1045,6 +1049,10 @@
       "2026-11-30": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-01": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -1968,35 +1976,18 @@
       "watchers": 2,
       "openIssues": 0,
       "openPRs": 0
+    },
+    {
+      "date": "2026-12-02",
+      "stars": 5,
+      "forks": 0,
+      "watchers": 2,
+      "openIssues": 0,
+      "openPRs": 0
     }
   ],
   "releases": [],
   "referrerSnapshots": [
-    {
-      "collectedAt": "2026-11-07T21:12:50.751Z",
-      "items": [
-        {
-          "referrer": "aocr.org",
-          "count": 4,
-          "uniques": 4
-        },
-        {
-          "referrer": "Bing",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "referrer": "DuckDuckGo",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "referrer": "Google",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
     {
       "collectedAt": "2026-11-08T03:16:16.000Z",
       "items": [
@@ -2994,6 +2985,16 @@
     },
     {
       "collectedAt": "2026-12-01T08:04:32.390Z",
+      "items": [
+        {
+          "referrer": "Google",
+          "count": 5,
+          "uniques": 4
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-02T09:43:17.398Z",
       "items": [
         {
           "referrer": "Google",
@@ -3005,29 +3006,6 @@
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-07T21:12:50.751Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
-          "title": "Overview",
-          "count": 8,
-          "uniques": 8
-        },
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blob/main/README.md",
-          "title": "/blob/main/README.md",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/commit/c2c58e51a566213d0ae007a3698d4771c4828af7",
-          "title": "/commit/c2c58e51a566213d0ae007a3698d4771c4828af7",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-08T03:16:16.000Z",
       "items": [
         {
@@ -4321,6 +4299,29 @@
     },
     {
       "collectedAt": "2026-12-01T08:04:32.390Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
+          "title": "Overview",
+          "count": 6,
+          "uniques": 5
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blame/main/LICENSE",
+          "title": "/blame/main/LICENSE",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blob/main/LICENSE",
+          "title": "/blob/main/LICENSE",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-02T09:43:17.398Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
