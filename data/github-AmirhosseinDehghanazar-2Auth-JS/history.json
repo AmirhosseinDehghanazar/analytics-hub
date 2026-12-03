@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.978Z"
   },
-  "lastSyncedAt": "2026-12-02T09:43:17.437Z",
+  "lastSyncedAt": "2026-12-03T14:05:14.102Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -535,6 +535,10 @@
       "2026-12-01": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-02": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "views": {
@@ -1051,6 +1055,10 @@
         "uniques": 0
       },
       "2026-12-01": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-02": {
         "count": 0,
         "uniques": 0
       }
@@ -1984,6 +1992,14 @@
       "watchers": 1,
       "openIssues": 0,
       "openPRs": 0
+    },
+    {
+      "date": "2026-12-03",
+      "stars": 5,
+      "forks": 0,
+      "watchers": 1,
+      "openIssues": 0,
+      "openPRs": 0
     }
   ],
   "releases": [
@@ -1997,16 +2013,6 @@
   ],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-08T03:16:17.090Z",
-      "items": [
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-08T12:24:57.870Z",
       "items": [
         {
@@ -2270,22 +2276,15 @@
     },
     {
       "collectedAt": "2026-12-02T09:43:17.437Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-03T14:05:14.102Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-08T03:16:17.090Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/2Auth-JS",
-          "title": "Overview",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-08T12:24:57.870Z",
       "items": [
         {
@@ -2554,6 +2553,10 @@
     },
     {
       "collectedAt": "2026-12-02T09:43:17.437Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-03T14:05:14.102Z",
       "items": []
     }
   ],
