@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-10T17:37:50.413Z"
   },
-  "lastSyncedAt": "2026-12-04T20:03:07.524Z",
+  "lastSyncedAt": "2026-12-05T05:07:31.212Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2000,21 +2000,19 @@
       "watchers": 0,
       "openIssues": 0,
       "openPRs": 0
+    },
+    {
+      "date": "2026-12-05",
+      "stars": 7,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "openPRs": 0
     }
   ],
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-09T03:36:19.878Z",
-      "items": [
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-09T14:39:26.473Z",
       "items": [
         {
@@ -2332,22 +2330,15 @@
     },
     {
       "collectedAt": "2026-12-04T20:03:07.524Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-05T05:07:31.212Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-09T03:36:19.878Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/analytics-hub",
-          "title": "Overview",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-09T14:39:26.473Z",
       "items": [
         {
@@ -2679,6 +2670,10 @@
     },
     {
       "collectedAt": "2026-12-04T20:03:07.524Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-05T05:07:31.212Z",
       "items": []
     }
   ],
