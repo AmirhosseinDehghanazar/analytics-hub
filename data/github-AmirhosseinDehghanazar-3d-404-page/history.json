@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:20.040Z"
   },
-  "lastSyncedAt": "2026-12-08T05:53:22.715Z",
+  "lastSyncedAt": "2026-12-08T17:25:20.209Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -553,6 +553,10 @@
         "uniques": 1
       },
       "2026-12-06": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-07": {
         "count": 0,
         "uniques": 0
       }
@@ -1093,6 +1097,10 @@
       "2026-12-06": {
         "count": 2,
         "uniques": 2
+      },
+      "2026-12-07": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -2077,16 +2085,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-12T14:12:53.812Z",
-      "items": [
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-12T22:57:33.680Z",
       "items": [
         {
@@ -2530,6 +2528,16 @@
     },
     {
       "collectedAt": "2026-12-08T05:53:22.715Z",
+      "items": [
+        {
+          "referrer": "Google",
+          "count": 2,
+          "uniques": 2
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-08T17:25:20.209Z",
       "items": [
         {
           "referrer": "Google",
@@ -2541,17 +2549,6 @@
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-12T14:12:53.812Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/3d-404-page",
-          "title": "Overview",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-12T22:57:33.680Z",
       "items": [
         {
@@ -3030,6 +3027,17 @@
     },
     {
       "collectedAt": "2026-12-08T05:53:22.715Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/3d-404-page",
+          "title": "Overview",
+          "count": 2,
+          "uniques": 2
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-08T17:25:20.209Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/3d-404-page",
