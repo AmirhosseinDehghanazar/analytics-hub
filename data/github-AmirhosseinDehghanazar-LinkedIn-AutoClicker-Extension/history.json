@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:21.093Z"
   },
-  "lastSyncedAt": "2026-12-11T05:23:41.976Z",
+  "lastSyncedAt": "2026-12-11T22:38:23.176Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -561,6 +561,10 @@
         "uniques": 1
       },
       "2026-12-08": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-09": {
         "count": 0,
         "uniques": 0
       }
@@ -1109,6 +1113,10 @@
       "2026-12-08": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-09": {
+        "count": 1,
+        "uniques": 1
       }
     }
   },
@@ -2117,10 +2125,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-14T03:59:00.411Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-14T12:41:30.794Z",
       "items": []
     },
@@ -2354,15 +2358,15 @@
     },
     {
       "collectedAt": "2026-12-11T05:23:41.976Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-11T22:38:23.176Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-14T03:59:00.411Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-14T12:41:30.794Z",
       "items": []
     },
@@ -2597,6 +2601,17 @@
     {
       "collectedAt": "2026-12-11T05:23:41.976Z",
       "items": []
+    },
+    {
+      "collectedAt": "2026-12-11T22:38:23.176Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/LinkedIn-AutoClicker-Extension",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
     }
   ],
   "stargazers": [

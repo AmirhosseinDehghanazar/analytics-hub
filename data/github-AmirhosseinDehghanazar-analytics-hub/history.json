@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-10T17:37:50.413Z"
   },
-  "lastSyncedAt": "2026-12-11T05:23:39.928Z",
+  "lastSyncedAt": "2026-12-11T22:38:13.749Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -559,6 +559,10 @@
       "2026-12-08": {
         "count": 42,
         "uniques": 12
+      },
+      "2026-12-09": {
+        "count": 41,
+        "uniques": 10
       }
     },
     "views": {
@@ -1101,6 +1105,10 @@
       "2026-12-08": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-09": {
+        "count": 1,
+        "uniques": 1
       }
     }
   },
@@ -2101,15 +2109,247 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-14T03:59:00.014Z",
-      "items": [
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
+      "collectedAt": "2026-11-14T12:41:29.002Z",
+      "items": []
     },
+    {
+      "collectedAt": "2026-11-14T21:47:27.298Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-15T03:43:57.492Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-15T13:07:49.598Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-15T22:16:11.248Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-16T14:15:10.970Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-17T01:15:54.472Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-17T15:08:03.458Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-18T00:10:59.187Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-18T14:45:48.212Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-18T23:41:33.648Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-19T04:57:58.555Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-19T14:53:20.349Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-19T23:59:48.701Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-20T06:15:40.319Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-20T19:24:19.687Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-21T04:43:38.789Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-21T13:52:20.992Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-21T22:33:47.401Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-22T03:58:21.122Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-22T13:45:18.171Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-22T22:56:36.449Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-23T04:40:08.326Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-23T16:47:47.696Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-24T03:35:43.126Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-24T16:41:09.365Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-25T01:43:31.294Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-25T16:25:11.469Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-26T01:17:30.290Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-26T15:59:08.117Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-27T01:15:17.825Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-27T15:48:07.356Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-28T00:49:33.926Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-28T14:43:28.563Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-28T23:05:14.344Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-29T04:31:54.104Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-29T14:43:42.544Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-29T23:28:47.103Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-30T05:01:28.164Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-11-30T17:43:45.165Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-01T08:04:34.978Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-02T09:43:15.911Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-03T14:05:21.697Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-04T09:22:45.971Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-04T20:03:07.524Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-05T05:07:31.212Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-05T14:52:43.745Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-05T23:36:04.649Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-06T04:47:40.148Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-06T14:51:38.024Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-06T23:43:52.123Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-07T05:06:48.656Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-07T17:50:40.934Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-08T05:53:30.221Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-08T17:25:32.602Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-09T03:01:21.711Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-09T19:38:32.057Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-10T11:59:01.566Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-11T05:23:39.928Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-11T22:38:13.749Z",
+      "items": []
+    }
+  ],
+  "contentSnapshots": [
     {
       "collectedAt": "2026-11-14T12:41:29.002Z",
       "items": []
@@ -2345,11 +2585,9 @@
     {
       "collectedAt": "2026-12-11T05:23:39.928Z",
       "items": []
-    }
-  ],
-  "contentSnapshots": [
+    },
     {
-      "collectedAt": "2026-11-14T03:59:00.014Z",
+      "collectedAt": "2026-12-11T22:38:13.749Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/analytics-hub",
@@ -2358,242 +2596,6 @@
           "uniques": 1
         }
       ]
-    },
-    {
-      "collectedAt": "2026-11-14T12:41:29.002Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-14T21:47:27.298Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-15T03:43:57.492Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-15T13:07:49.598Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-15T22:16:11.248Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-16T14:15:10.970Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-17T01:15:54.472Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-17T15:08:03.458Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-18T00:10:59.187Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-18T14:45:48.212Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-18T23:41:33.648Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-19T04:57:58.555Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-19T14:53:20.349Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-19T23:59:48.701Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-20T06:15:40.319Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-20T19:24:19.687Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-21T04:43:38.789Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-21T13:52:20.992Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-21T22:33:47.401Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-22T03:58:21.122Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-22T13:45:18.171Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-22T22:56:36.449Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-23T04:40:08.326Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-23T16:47:47.696Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-24T03:35:43.126Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-24T16:41:09.365Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-25T01:43:31.294Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-25T16:25:11.469Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-26T01:17:30.290Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-26T15:59:08.117Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-27T01:15:17.825Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-27T15:48:07.356Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-28T00:49:33.926Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-28T14:43:28.563Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-28T23:05:14.344Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-29T04:31:54.104Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-29T14:43:42.544Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-29T23:28:47.103Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-30T05:01:28.164Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-11-30T17:43:45.165Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-01T08:04:34.978Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-02T09:43:15.911Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-03T14:05:21.697Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-04T09:22:45.971Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-04T20:03:07.524Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-05T05:07:31.212Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-05T14:52:43.745Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-05T23:36:04.649Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-06T04:47:40.148Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-06T14:51:38.024Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-06T23:43:52.123Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-07T05:06:48.656Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-07T17:50:40.934Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-08T05:53:30.221Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-08T17:25:32.602Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-09T03:01:21.711Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-09T19:38:32.057Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-10T11:59:01.566Z",
-      "items": []
-    },
-    {
-      "collectedAt": "2026-12-11T05:23:39.928Z",
-      "items": []
     }
   ],
   "stargazers": [
