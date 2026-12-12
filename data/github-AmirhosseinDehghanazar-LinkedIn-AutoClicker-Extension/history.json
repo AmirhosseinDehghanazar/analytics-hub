@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:21.093Z"
   },
-  "lastSyncedAt": "2026-12-11T22:38:23.176Z",
+  "lastSyncedAt": "2026-12-12T12:55:13.418Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -565,6 +565,14 @@
         "uniques": 0
       },
       "2026-12-09": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-10": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-11": {
         "count": 0,
         "uniques": 0
       }
@@ -1117,6 +1125,14 @@
       "2026-12-09": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-10": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-11": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -2120,15 +2136,19 @@
       "watchers": 1,
       "openIssues": 0,
       "openPRs": 0
+    },
+    {
+      "date": "2026-12-12",
+      "stars": 9,
+      "forks": 0,
+      "watchers": 1,
+      "openIssues": 0,
+      "openPRs": 0
     }
   ],
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-14T12:41:30.794Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-14T21:47:22.395Z",
       "items": []
     },
@@ -2362,15 +2382,15 @@
     },
     {
       "collectedAt": "2026-12-11T22:38:23.176Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-12T12:55:13.418Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-14T12:41:30.794Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-14T21:47:22.395Z",
       "items": []
     },
@@ -2604,6 +2624,17 @@
     },
     {
       "collectedAt": "2026-12-11T22:38:23.176Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/LinkedIn-AutoClicker-Extension",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-12T12:55:13.418Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/LinkedIn-AutoClicker-Extension",

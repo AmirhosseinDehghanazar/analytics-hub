@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-10T17:37:50.413Z"
   },
-  "lastSyncedAt": "2026-12-11T22:38:13.749Z",
+  "lastSyncedAt": "2026-12-12T12:55:08.648Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -563,6 +563,14 @@
       "2026-12-09": {
         "count": 41,
         "uniques": 10
+      },
+      "2026-12-10": {
+        "count": 12,
+        "uniques": 2
+      },
+      "2026-12-11": {
+        "count": 32,
+        "uniques": 6
       }
     },
     "views": {
@@ -1109,6 +1117,14 @@
       "2026-12-09": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-10": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-11": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -2104,15 +2120,19 @@
       "watchers": 0,
       "openIssues": 0,
       "openPRs": 0
+    },
+    {
+      "date": "2026-12-12",
+      "stars": 7,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "openPRs": 0
     }
   ],
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-14T12:41:29.002Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-14T21:47:27.298Z",
       "items": []
     },
@@ -2346,15 +2366,15 @@
     },
     {
       "collectedAt": "2026-12-11T22:38:13.749Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-12T12:55:08.648Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-14T12:41:29.002Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-14T21:47:27.298Z",
       "items": []
     },
@@ -2588,6 +2608,17 @@
     },
     {
       "collectedAt": "2026-12-11T22:38:13.749Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/analytics-hub",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-12T12:55:08.648Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/analytics-hub",
