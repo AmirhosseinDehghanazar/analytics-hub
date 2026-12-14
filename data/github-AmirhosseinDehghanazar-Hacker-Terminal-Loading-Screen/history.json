@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.896Z"
   },
-  "lastSyncedAt": "2026-12-14T02:53:21.254Z",
+  "lastSyncedAt": "2026-12-14T23:51:52.725Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -573,6 +573,14 @@
         "uniques": 0
       },
       "2026-12-11": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-12": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-13": {
         "count": 0,
         "uniques": 0
       }
@@ -1133,6 +1141,14 @@
       "2026-12-11": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-12": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-13": {
+        "count": 0,
+        "uniques": 0
       }
     }
   },
@@ -2165,26 +2181,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-15T13:07:49.616Z",
-      "items": [
-        {
-          "referrer": "Google",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "referrer": "Bing",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "referrer": "aocr.org",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-15T22:16:09.466Z",
       "items": [
         {
@@ -2911,6 +2907,26 @@
     },
     {
       "collectedAt": "2026-12-14T02:53:21.254Z",
+      "items": [
+        {
+          "referrer": "Google",
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "referrer": "Bing",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "referrer": "search.brave.com",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-14T23:51:52.725Z",
       "items": [
         {
           "referrer": "Google",
@@ -2932,23 +2948,6 @@
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-15T13:07:49.616Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
-          "title": "Overview",
-          "count": 4,
-          "uniques": 4
-        },
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/commit/c2c58e51a566213d0ae007a3698d4771c4828af7",
-          "title": "/commit/c2c58e51a566213d0ae007a3698d4771c4828af7",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-15T22:16:09.466Z",
       "items": [
         {
@@ -4026,6 +4025,23 @@
     },
     {
       "collectedAt": "2026-12-14T02:53:21.254Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
+          "title": "Overview",
+          "count": 7,
+          "uniques": 6
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/tree/main/src",
+          "title": "/tree/main/src",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-14T23:51:52.725Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
