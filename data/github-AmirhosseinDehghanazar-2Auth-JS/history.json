@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.978Z"
   },
-  "lastSyncedAt": "2026-12-17T12:03:09.617Z",
+  "lastSyncedAt": "2026-12-17T21:36:49.201Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2237,10 +2237,6 @@
   ],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-18T14:45:48.406Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-18T23:41:29.368Z",
       "items": []
     },
@@ -2474,15 +2470,15 @@
     },
     {
       "collectedAt": "2026-12-17T12:03:09.617Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-17T21:36:49.201Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-18T14:45:48.406Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-18T23:41:29.368Z",
       "items": []
     },
@@ -2716,6 +2712,10 @@
     },
     {
       "collectedAt": "2026-12-17T12:03:09.617Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-17T21:36:49.201Z",
       "items": []
     }
   ],
