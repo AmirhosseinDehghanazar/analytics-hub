@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:21.093Z"
   },
-  "lastSyncedAt": "2026-12-19T16:14:11.769Z",
+  "lastSyncedAt": "2026-12-19T20:41:30.338Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2261,10 +2261,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-21T13:52:20.968Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-21T22:33:37.673Z",
       "items": []
     },
@@ -2498,15 +2494,15 @@
     },
     {
       "collectedAt": "2026-12-19T16:14:11.769Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-19T20:41:30.338Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-21T13:52:20.968Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-21T22:33:37.673Z",
       "items": []
     },
@@ -2859,6 +2855,17 @@
     },
     {
       "collectedAt": "2026-12-19T16:14:11.769Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/LinkedIn-AutoClicker-Extension",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-19T20:41:30.338Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/LinkedIn-AutoClicker-Extension",
