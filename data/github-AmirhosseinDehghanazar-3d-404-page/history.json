@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:20.040Z"
   },
-  "lastSyncedAt": "2026-12-23T03:58:10.293Z",
+  "lastSyncedAt": "2026-12-23T12:51:43.643Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -615,6 +615,10 @@
       "2026-12-21": {
         "count": 1,
         "uniques": 1
+      },
+      "2026-12-22": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "views": {
@@ -1211,6 +1215,10 @@
         "uniques": 0
       },
       "2026-12-21": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-22": {
         "count": 0,
         "uniques": 0
       }
@@ -2317,10 +2325,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-26T15:59:07.715Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-27T01:15:17.920Z",
       "items": []
     },
@@ -2770,6 +2774,16 @@
     },
     {
       "collectedAt": "2026-12-23T03:58:10.293Z",
+      "items": [
+        {
+          "referrer": "Google",
+          "count": 2,
+          "uniques": 2
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-23T12:51:43.643Z",
       "items": [
         {
           "referrer": "Google",
@@ -2781,10 +2795,6 @@
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-26T15:59:07.715Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-27T01:15:17.920Z",
       "items": []
     },
@@ -4116,6 +4126,47 @@
     },
     {
       "collectedAt": "2026-12-23T03:58:10.293Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/3d-404-page",
+          "title": "Overview",
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/3d-404-page/blob/main/index.html",
+          "title": "/blob/main/index.html",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/3d-404-page/tree/main/public",
+          "title": "/tree/main/public",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/3d-404-page/tree/main/src",
+          "title": "/tree/main/src",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/3d-404-page/tree/main/src/components",
+          "title": "/tree/main/src/components",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/3d-404-page/tree/main/src/components/common",
+          "title": "/tree/main/src/components/common",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-23T12:51:43.643Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/3d-404-page",
