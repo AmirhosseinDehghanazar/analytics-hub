@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.896Z"
   },
-  "lastSyncedAt": "2026-12-24T04:01:46.619Z",
+  "lastSyncedAt": "2026-12-24T12:56:09.689Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2333,16 +2333,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-28T00:49:33.517Z",
-      "items": [
-        {
-          "referrer": "Google",
-          "count": 6,
-          "uniques": 5
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-28T14:43:29.690Z",
       "items": [
         {
@@ -3244,6 +3234,21 @@
     },
     {
       "collectedAt": "2026-12-24T04:01:46.619Z",
+      "items": [
+        {
+          "referrer": "Google",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "referrer": "Bing",
+          "count": 2,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-24T12:56:09.689Z",
       "items": [
         {
           "referrer": "Google",
@@ -3260,29 +3265,6 @@
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-28T00:49:33.517Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
-          "title": "Overview",
-          "count": 6,
-          "uniques": 5
-        },
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blame/main/LICENSE",
-          "title": "/blame/main/LICENSE",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blob/main/LICENSE",
-          "title": "/blob/main/LICENSE",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-11-28T14:43:29.690Z",
       "items": [
         {
@@ -4222,6 +4204,23 @@
     },
     {
       "collectedAt": "2026-12-24T04:01:46.619Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
+          "title": "Overview",
+          "count": 6,
+          "uniques": 3
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/tree/main/src",
+          "title": "/tree/main/src",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-24T12:56:09.689Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
