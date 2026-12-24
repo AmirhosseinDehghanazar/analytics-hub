@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-10T17:37:50.413Z"
   },
-  "lastSyncedAt": "2026-12-23T22:24:03.869Z",
+  "lastSyncedAt": "2026-12-24T04:01:42.405Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2304,15 +2304,19 @@
       "watchers": 0,
       "openIssues": 0,
       "openPRs": 0
+    },
+    {
+      "date": "2026-12-24",
+      "stars": 7,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "openPRs": 0
     }
   ],
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-27T15:48:07.356Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-28T00:49:33.926Z",
       "items": []
     },
@@ -2546,15 +2550,15 @@
     },
     {
       "collectedAt": "2026-12-23T22:24:03.869Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-24T04:01:42.405Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-27T15:48:07.356Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-28T00:49:33.926Z",
       "items": []
     },
@@ -3005,6 +3009,17 @@
     },
     {
       "collectedAt": "2026-12-23T22:24:03.869Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/analytics-hub",
+          "title": "Overview",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-24T04:01:42.405Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/analytics-hub",
