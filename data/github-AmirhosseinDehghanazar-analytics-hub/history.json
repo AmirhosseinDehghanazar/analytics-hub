@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-10T17:37:50.413Z"
   },
-  "lastSyncedAt": "2026-12-25T03:48:54.257Z",
+  "lastSyncedAt": "2026-12-25T12:48:27.831Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -615,6 +615,14 @@
       "2026-12-22": {
         "count": 67,
         "uniques": 15
+      },
+      "2026-12-23": {
+        "count": 72,
+        "uniques": 21
+      },
+      "2026-12-24": {
+        "count": 53,
+        "uniques": 10
       }
     },
     "views": {
@@ -1211,6 +1219,14 @@
         "uniques": 0
       },
       "2026-12-22": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-23": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-24": {
         "count": 0,
         "uniques": 0
       }
@@ -2325,10 +2341,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-11-29T04:31:54.104Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-29T14:43:42.544Z",
       "items": []
     },
@@ -2562,15 +2574,15 @@
     },
     {
       "collectedAt": "2026-12-25T03:48:54.257Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-25T12:48:27.831Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-11-29T04:31:54.104Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-11-29T14:43:42.544Z",
       "items": []
     },
@@ -3057,6 +3069,10 @@
           "uniques": 1
         }
       ]
+    },
+    {
+      "collectedAt": "2026-12-25T12:48:27.831Z",
+      "items": []
     }
   ],
   "stargazers": [
