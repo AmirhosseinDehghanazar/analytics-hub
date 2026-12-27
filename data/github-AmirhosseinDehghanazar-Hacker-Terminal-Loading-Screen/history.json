@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.896Z"
   },
-  "lastSyncedAt": "2026-12-26T21:12:21.241Z",
+  "lastSyncedAt": "2026-12-27T03:20:58.687Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2368,20 +2368,18 @@
       "watchers": 2,
       "openIssues": 0,
       "openPRs": 0
+    },
+    {
+      "date": "2026-12-27",
+      "stars": 5,
+      "forks": 0,
+      "watchers": 2,
+      "openIssues": 0,
+      "openPRs": 0
     }
   ],
   "releases": [],
   "referrerSnapshots": [
-    {
-      "collectedAt": "2026-12-01T08:04:32.390Z",
-      "items": [
-        {
-          "referrer": "Google",
-          "count": 5,
-          "uniques": 4
-        }
-      ]
-    },
     {
       "collectedAt": "2026-12-02T09:43:17.398Z",
       "items": [
@@ -3304,6 +3302,16 @@
     },
     {
       "collectedAt": "2026-12-26T21:12:21.241Z",
+      "items": [
+        {
+          "referrer": "Google",
+          "count": 3,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-27T03:20:58.687Z",
       "items": [
         {
           "referrer": "Google",
@@ -3315,29 +3323,6 @@
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-12-01T08:04:32.390Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
-          "title": "Overview",
-          "count": 6,
-          "uniques": 5
-        },
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blame/main/LICENSE",
-          "title": "/blame/main/LICENSE",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blob/main/LICENSE",
-          "title": "/blob/main/LICENSE",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-12-02T09:43:17.398Z",
       "items": [
         {
@@ -4205,6 +4190,17 @@
     },
     {
       "collectedAt": "2026-12-26T21:12:21.241Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
+          "title": "Overview",
+          "count": 4,
+          "uniques": 2
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-27T03:20:58.687Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
