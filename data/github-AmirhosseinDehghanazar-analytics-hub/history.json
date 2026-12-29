@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-10T17:37:50.413Z"
   },
-  "lastSyncedAt": "2026-12-29T01:21:12.290Z",
+  "lastSyncedAt": "2026-12-29T14:11:41.984Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -635,6 +635,10 @@
       "2026-12-27": {
         "count": 64,
         "uniques": 16
+      },
+      "2026-12-28": {
+        "count": 41,
+        "uniques": 11
       }
     },
     "views": {
@@ -1253,6 +1257,10 @@
       "2026-12-27": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-28": {
+        "count": 1,
+        "uniques": 1
       }
     }
   },
@@ -2397,10 +2405,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-12-05T14:52:43.745Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-12-05T23:36:04.649Z",
       "items": []
     },
@@ -2634,15 +2638,15 @@
     },
     {
       "collectedAt": "2026-12-29T01:21:12.290Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-29T14:11:41.984Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-12-05T14:52:43.745Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-12-05T23:36:04.649Z",
       "items": []
     },
@@ -3129,6 +3133,17 @@
     {
       "collectedAt": "2026-12-29T01:21:12.290Z",
       "items": []
+    },
+    {
+      "collectedAt": "2026-12-29T14:11:41.984Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/analytics-hub/commits",
+          "title": "/commits",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
     }
   ],
   "stargazers": [
