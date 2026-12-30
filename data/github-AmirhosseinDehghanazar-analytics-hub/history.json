@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-10T17:37:50.413Z"
   },
-  "lastSyncedAt": "2026-12-30T13:22:25.517Z",
+  "lastSyncedAt": "2026-12-30T23:54:43.804Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -2421,10 +2421,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-12-06T23:43:52.123Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-12-07T05:06:48.656Z",
       "items": []
     },
@@ -2658,15 +2654,15 @@
     },
     {
       "collectedAt": "2026-12-30T13:22:25.517Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2026-12-30T23:54:43.804Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-12-06T23:43:52.123Z",
-      "items": []
-    },
-    {
       "collectedAt": "2026-12-07T05:06:48.656Z",
       "items": []
     },
@@ -3173,6 +3169,17 @@
     },
     {
       "collectedAt": "2026-12-30T13:22:25.517Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/analytics-hub/commits",
+          "title": "/commits",
+          "count": 1,
+          "uniques": 1
+        }
+      ]
+    },
+    {
+      "collectedAt": "2026-12-30T23:54:43.804Z",
       "items": [
         {
           "path": "/AmirhosseinDehghanazar/analytics-hub/commits",
