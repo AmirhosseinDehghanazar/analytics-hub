@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:20.040Z"
   },
-  "lastSyncedAt": "2027-01-01T04:34:39.601Z",
+  "lastSyncedAt": "2027-01-01T14:08:48.923Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -651,6 +651,10 @@
       "2026-12-30": {
         "count": 3,
         "uniques": 3
+      },
+      "2026-12-31": {
+        "count": 2,
+        "uniques": 2
       }
     },
     "views": {
@@ -1283,6 +1287,10 @@
         "uniques": 0
       },
       "2026-12-30": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-31": {
         "count": 0,
         "uniques": 0
       }
@@ -2461,16 +2469,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-12-09T03:01:17.664Z",
-      "items": [
-        {
-          "referrer": "Google",
-          "count": 2,
-          "uniques": 2
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-12-09T19:38:32.357Z",
       "items": [
         {
@@ -2956,22 +2954,15 @@
     },
     {
       "collectedAt": "2027-01-01T04:34:39.601Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2027-01-01T14:08:48.923Z",
       "items": []
     }
   ],
   "contentSnapshots": [
     {
-      "collectedAt": "2026-12-09T03:01:17.664Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/3d-404-page",
-          "title": "Overview",
-          "count": 2,
-          "uniques": 2
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-12-09T19:38:32.357Z",
       "items": [
         {
@@ -4627,6 +4618,10 @@
     },
     {
       "collectedAt": "2027-01-01T04:34:39.601Z",
+      "items": []
+    },
+    {
+      "collectedAt": "2027-01-01T14:08:48.923Z",
       "items": []
     }
   ],

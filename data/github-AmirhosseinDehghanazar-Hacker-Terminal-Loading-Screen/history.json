@@ -15,7 +15,7 @@
     "defaultBranch": "main",
     "trackingSince": "2026-08-09T22:28:18.896Z"
   },
-  "lastSyncedAt": "2027-01-01T04:34:38.857Z",
+  "lastSyncedAt": "2027-01-01T14:08:47.633Z",
   "lastSyncStatus": "ok",
   "lastSyncError": null,
   "daily": {
@@ -651,6 +651,10 @@
       "2026-12-30": {
         "count": 0,
         "uniques": 0
+      },
+      "2026-12-31": {
+        "count": 0,
+        "uniques": 0
       }
     },
     "views": {
@@ -1283,6 +1287,10 @@
         "uniques": 0
       },
       "2026-12-30": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-31": {
         "count": 1,
         "uniques": 1
       }
@@ -2461,21 +2469,6 @@
   "releases": [],
   "referrerSnapshots": [
     {
-      "collectedAt": "2026-12-09T03:01:15.602Z",
-      "items": [
-        {
-          "referrer": "Google",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "referrer": "search.brave.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ]
-    },
-    {
       "collectedAt": "2026-12-09T19:38:31.562Z",
       "items": [
         {
@@ -3358,20 +3351,13 @@
     {
       "collectedAt": "2027-01-01T04:34:38.857Z",
       "items": []
+    },
+    {
+      "collectedAt": "2027-01-01T14:08:47.633Z",
+      "items": []
     }
   ],
   "contentSnapshots": [
-    {
-      "collectedAt": "2026-12-09T03:01:15.602Z",
-      "items": [
-        {
-          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
-          "title": "Overview",
-          "count": 4,
-          "uniques": 4
-        }
-      ]
-    },
     {
       "collectedAt": "2026-12-09T19:38:31.562Z",
       "items": [
@@ -4234,6 +4220,23 @@
           "title": "Overview",
           "count": 2,
           "uniques": 2
+        }
+      ]
+    },
+    {
+      "collectedAt": "2027-01-01T14:08:47.633Z",
+      "items": [
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen",
+          "title": "Overview",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "path": "/AmirhosseinDehghanazar/Hacker-Terminal-Loading-Screen/blob/main/README.md",
+          "title": "/blob/main/README.md",
+          "count": 1,
+          "uniques": 1
         }
       ]
     }
